@@ -463,3 +463,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--green); outline
 .card .credits h3 { color: var(--purple); font-size: 0.85rem; }
 
 .project .note { color: var(--muted); font-size: 0.85rem; margin-top: 16px; margin-bottom: 0; }
+
+/* wide (non-square) project logos */
+.project .project-head img.wide-logo { width: auto; height: 64px; max-width: 100%; border-radius: 10px; }
+:root[data-theme="light"] .project .project-head img.wide-logo { background: #08140f; padding: 10px 16px; height: 84px; }

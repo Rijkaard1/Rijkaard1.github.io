@@ -245,6 +245,18 @@
     "Open live site →": "Live-Seite öffnen →",
     "The free server sleeps when nobody uses it, so the first sign-in can take up to a minute.":
       "Der kostenlose Server schläft, wenn ihn niemand nutzt. Die erste Anmeldung kann deshalb bis zu einer Minute dauern.",
+    "RetroKit logo": "RetroKit-Logo",
+    "Final project, second year · Digital Business · Kasem Bundit University":
+      "Abschlussprojekt im zweiten Studienjahr · Digital Business · Kasem Bundit University",
+    "RetroKit is one of my final projects for the second year: a football jersey online store, built for the Digital Business course. It is a demo e-business for a class presentation, not a real shop.":
+      "RetroKit ist eines meiner Abschlussprojekte im zweiten Studienjahr: ein Online-Shop für Fußballtrikots, entwickelt für den Kurs Digital Business. Es ist ein Demo-E-Business für eine Kurspräsentation, kein echtes Geschäft.",
+    "The site has a store of 21 season kits with search, size choice and a cart, a name and number customizer, and special limited kits with player photos. It also has checkout options (card, PromptPay or bank transfer), an order tracker, a membership sign-up, news, reviews and an FAQ. An interactive break-even chart shows how many shirts the business must sell to make a profit.":
+      "Die Seite hat einen Shop mit 21 Saison-Trikots mit Suche, Größenauswahl und Warenkorb, einen Konfigurator für Namen und Nummer sowie limitierte Spezial-Trikots mit Spielerfotos. Dazu gibt es Bezahloptionen (Karte, PromptPay oder Banküberweisung), eine Bestellverfolgung, eine Mitglieds-Anmeldung, News, Bewertungen und eine FAQ. Ein interaktives Break-even-Diagramm zeigt, wie viele Trikots verkauft werden müssen, damit sich das Geschäft lohnt.",
+    "E-commerce demo": "E-Commerce-Demo",
+    "Break-even analysis": "Break-even-Analyse",
+    "Enlarge: RetroKit store": "Vergrößern: RetroKit-Shop",
+    "The RetroKit store page with the title This Season's Kits, a kit search box, and jerseys of Arsenal, FC Barcelona and Bayern Munich":
+      "Die RetroKit-Shopseite mit dem Titel This Season's Kits, einer Suche und Trikots von Arsenal, FC Barcelona und Bayern München",
     "Enlarged screenshot": "Vergrößerter Screenshot",
     "Close": "Schließen",
     "Enlarge: The Coder tells the story": "Vergrößern: Der Coder erzählt die Geschichte",
