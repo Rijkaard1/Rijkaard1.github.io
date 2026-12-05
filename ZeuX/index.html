@@ -36,7 +36,6 @@
           <div class="hero-actions">
             <a class="button button-primary" href="#editions">Explore editions</a>
             <a class="button button-glass" href="#design">View the phone</a>
-            <button class="button button-glass" type="button" id="start-presentation" aria-haspopup="dialog">Presentation mode</button>
           </div>
         </div>
       </div>
@@ -242,7 +241,7 @@
             <table>
               <caption>All editions include Vortex X1, Prism G1, and FluxDrive.</caption>
               <thead><tr><th scope="col">Edition</th><th scope="col">RAM</th><th scope="col">Storage</th><th scope="col">Price</th></tr></thead>
-              <tbody data-edition-rows></tbody>
+              <tbody></tbody>
             </table>
           </div>
         </details>
@@ -262,53 +261,6 @@
       <p class="dialog-note">This selection is part of the class demo. No order has been placed.</p>
       <button class="button button-primary" autofocus>Back to editions</button>
     </form>
-  </dialog>
-  <dialog id="presentation-dialog" aria-label="ZeuX class presentation">
-    <div class="presentation-layout">
-      <header class="presentation-bar">
-        <span class="wordmark" aria-label="ZeuX"><span class="brand-mark" aria-hidden="true"></span>ZeuX</span>
-        <button class="button button-outline" id="exit-presentation" type="button" autofocus>Exit presentation</button>
-      </header>
-      <section class="presentation-slide presentation-hero" aria-label="Phone reveal">
-        <div>
-          <p class="eyebrow"><span></span> Gaming phone concept</p>
-          <h2>Power in <em>play.</em></h2>
-          <p>A graphite gaming phone with a 144 Hz adaptive OLED, active liquid cooling, and a 7.8 mm design target.</p>
-        </div>
-        <img src="ZeuX-Hero.jpg" width="1672" height="941" alt="" loading="lazy">
-      </section>
-      <section class="presentation-slide presentation-art" aria-label="Chips" hidden>
-        <div><p class="eyebrow">Performance</p><h2>The chips inside.</h2><p>Vortex X1 handles the game. Prism G1 renders it. FluxDrive loads it.</p></div>
-        <img src="ZeuX-Chip-Concept.png" width="2172" height="724" alt="Vortex X1 CPU, Prism G1 GPU, and FluxDrive storage" loading="lazy">
-      </section>
-      <section class="presentation-slide presentation-art" aria-label="Hardware" hidden>
-        <div><p class="eyebrow">Hardware</p><h2>Inside ZeuX.</h2><p>A slim OLED, a sealed cooling loop, and a dual-cell battery fit behind the graphite shell.</p></div>
-        <img src="ZeuX-Internal-Hardware-Concept.png" width="1672" height="941" alt="Exploded ZeuX showing the OLED, cooling plate, electronics, and rear shell" loading="lazy">
-      </section>
-      <section class="presentation-slide presentation-demos" aria-label="Product demos" hidden>
-        <p class="eyebrow">Live walkthrough</p><h2>Put ZeuX to the test.</h2>
-        <div class="presentation-demo-links">
-          <a href="#mini-demo"><strong>ZeuXMini</strong><span>Try a gaming command</span></a>
-          <a href="#camera-demo"><strong>Camera zoom</strong><span>Frame the track at 150×</span></a>
-          <a href="#map-demo"><strong>ZeuXMap</strong><span>Lock a simulated device</span></a>
-        </div>
-      </section>
-      <section class="presentation-slide presentation-editions" aria-label="Editions and prices" hidden>
-        <p class="eyebrow">Editions</p><h2>Find your ZeuX.</h2>
-        <div class="comparison-scroll" tabindex="0" role="region" aria-label="Edition prices">
-          <table>
-            <caption>Concept prices in Thai baht (THB).</caption>
-            <thead><tr><th scope="col">Edition</th><th scope="col">RAM</th><th scope="col">Storage</th><th scope="col">Price</th></tr></thead>
-            <tbody data-edition-rows></tbody>
-          </table>
-        </div>
-      </section>
-      <footer class="presentation-bar presentation-controls">
-        <button class="button button-outline" id="previous-slide" type="button">Previous</button>
-        <div><output id="slide-position" aria-live="polite">1 / 5 · Phone reveal</output><small>Use ← and → to navigate</small></div>
-        <button class="button button-primary" id="next-slide" type="button">Next</button>
-      </footer>
-    </div>
   </dialog>
 </body>
 </html>
