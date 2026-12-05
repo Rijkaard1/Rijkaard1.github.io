@@ -47,6 +47,9 @@ for (const button of galleryButtons) {
   button.addEventListener("click", () => {
     const view = button.dataset.view;
     phoneGallery.dataset.angle = view;
+    phoneGallery.querySelectorAll(".angle-shot").forEach((shot) => {
+      shot.toggleAttribute("aria-hidden", view !== "all" && shot.dataset.shot !== view);
+    });
     viewCaption.textContent = viewCaptions[view];
     for (const option of galleryButtons) {
       option.setAttribute("aria-pressed", String(option === button));

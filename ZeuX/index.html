@@ -7,8 +7,8 @@
   <meta name="description" content="Meet ZeuX, a fictional gaming phone designed for extreme performance in a slim graphite body.">
   <title>ZeuX — The Gaming Phone Concept</title>
   <link rel="preload" as="image" href="ZeuX-Hero.jpg">
-  <link rel="stylesheet" href="styles.css?v=camera-zoom">
-  <script src="site.js?v=camera-zoom" defer></script>
+  <link rel="stylesheet" href="styles.css?v=angle-shots">
+  <script src="site.js?v=angle-shots" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -52,7 +52,7 @@
       <div class="design-copy">
         <p class="eyebrow">Industrial design</p>
         <h2 id="design-title">Slim by design.</h2>
-        <p>Matte graphite, a single cyan slash, and two flush shoulder controls. Explore the approved concept from three angles.</p>
+        <p>Matte graphite, a single cyan slash, and two flush shoulder controls. Explore each approved angle as its own product shot.</p>
         <div class="view-switch" aria-label="Phone view">
           <button type="button" data-view="all" aria-pressed="true">All views</button>
           <button type="button" data-view="front" aria-pressed="false">Front</button>
@@ -61,8 +61,19 @@
         </div>
         <p id="view-caption" class="view-caption" aria-live="polite">Front, back, and side concept views.</p>
       </div>
-      <figure class="hero-visual phone-gallery" data-angle="all">
-        <img src="ZeuX-Phone-Concept.png" width="1672" height="941" alt="Front, rear, and slim side views of the graphite ZeuX with cyan accents">
+      <figure class="phone-gallery" data-angle="all" aria-label="ZeuX product angle gallery">
+        <div class="angle-shot" data-shot="front">
+          <img src="ZeuX-Angle-Front.png" width="1024" height="1536" loading="eager" decoding="async" alt="ZeuX front view with its cyan X OLED wallpaper">
+          <figcaption><span>01</span><strong>Front</strong><small>144 Hz adaptive OLED</small></figcaption>
+        </div>
+        <div class="angle-shot" data-shot="back">
+          <img src="ZeuX-Angle-Back.png" width="1024" height="1536" loading="eager" decoding="async" alt="ZeuX rear view with cyan slash and triple camera shelf">
+          <figcaption><span>02</span><strong>Back</strong><small>48 MP / 150× telephoto array</small></figcaption>
+        </div>
+        <div class="angle-shot" data-shot="side">
+          <img src="ZeuX-Angle-Side.png" width="768" height="1536" loading="eager" decoding="async" alt="ZeuX slim side profile with cyan shoulder controls">
+          <figcaption><span>03</span><strong>Side</strong><small>Flush per-game shoulder controls</small></figcaption>
+        </div>
       </figure>
     </section>
     <section class="wrap section" id="performance" aria-labelledby="performance-title">
