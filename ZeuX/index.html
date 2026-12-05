@@ -162,14 +162,23 @@
           <fieldset>
             <legend class="visually-hidden">Choose an edition</legend>
             <div class="edition-grid">
-              <label class="edition-option"><input type="radio" name="edition" value="ZeuX" checked><span><strong>ZeuX</strong><b>512 GB</b><small>12 GB RAM</small></span></label>
-              <label class="edition-option"><input type="radio" name="edition" value="ZeuX Plus"><span><strong>ZeuX Plus</strong><b>1 TB</b><small>12 GB RAM</small></span></label>
-              <label class="edition-option"><input type="radio" name="edition" value="ZeuX Max"><span><strong>ZeuX Max</strong><b>2 TB</b><small>16 GB RAM</small></span></label>
+              <label class="edition-option">
+                <input type="radio" name="edition" value="ZeuX" checked>
+                <span><strong>ZeuX</strong><b>512 GB</b><small>12 GB RAM</small><span class="edition-price">฿24,990</span></span>
+              </label>
+              <label class="edition-option">
+                <input type="radio" name="edition" value="ZeuX Plus">
+                <span><strong>ZeuX Plus</strong><b>1 TB</b><small>12 GB RAM</small><span class="edition-price">฿28,990</span></span>
+              </label>
+              <label class="edition-option">
+                <input type="radio" name="edition" value="ZeuX Max">
+                <span><strong>ZeuX Max</strong><b>2 TB</b><small>16 GB RAM</small><span class="edition-price">฿34,990</span></span>
+              </label>
             </div>
           </fieldset>
           <div class="edition-actions">
             <button class="button button-primary" type="submit">Preview selection</button>
-            <p>Fictional product for a class presentation.</p>
+            <p>Concept prices in Thai baht (THB) for a class presentation.</p>
           </div>
         </form>
       </div>
@@ -184,6 +193,7 @@
       <p class="eyebrow"><span></span> Your selection</p>
       <h2 id="preview-title"></h2>
       <p id="preview-specs"></p>
+      <p class="edition-price" id="preview-price"></p>
       <p class="dialog-note">This selection is part of the class demo. No order has been placed.</p>
       <button class="button button-primary" autofocus>Back to editions</button>
     </form>

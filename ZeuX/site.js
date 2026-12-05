@@ -2,6 +2,7 @@ const editionForm = document.querySelector("#edition-form");
 const editionDialog = document.querySelector("#edition-dialog");
 const previewTitle = document.querySelector("#preview-title");
 const previewSpecs = document.querySelector("#preview-specs");
+const previewPrice = document.querySelector("#preview-price");
 
 editionForm.addEventListener("submit", (event) => {
   event.preventDefault();
@@ -12,6 +13,7 @@ editionForm.addEventListener("submit", (event) => {
 
   previewTitle.textContent = selectedEdition.value;
   previewSpecs.textContent = `${storage} FluxDrive · ${memory} · Graphite / Electric cyan`;
+  previewPrice.textContent = card.querySelector(".edition-price").textContent;
   editionDialog.showModal();
 });
 
