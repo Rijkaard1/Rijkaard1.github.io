@@ -92,6 +92,23 @@
       <div class="hardware-explorer">
         <div class="hardware-stage hardware-stage-layers">
           <img src="ZeuX-Internal-Hardware-Concept.png" width="1672" height="941" loading="lazy" decoding="async" alt="Exploded ZeuX from left to right: OLED, cooling plate, circuit board and battery, graphite rear shell">
+          <svg class="cooling-trace" viewBox="0 0 1672 941" aria-hidden="true" focusable="false">
+            <defs>
+              <path id="coolant-channel" pathLength="100" d="M 714 239
+                Q 713 255 695 258 L 568 274 Q 553 278 553 296 L 553 307 Q 554 325 571 323
+                L 724 308 Q 745 306 745 329 L 745 334 Q 745 356 725 360
+                L 572 373 Q 553 375 553 396 L 553 404 Q 554 425 573 423
+                L 724 412 Q 745 411 745 433 L 745 440 Q 745 461 724 465
+                L 572 473 Q 553 474 553 496 L 553 506 Q 554 524 573 524
+                L 724 519 Q 745 519 745 540 L 745 548 Q 745 568 725 571
+                L 573 573 Q 553 573 553 596 L 553 602 Q 554 623 573 623
+                L 722 625 Q 745 625 745 646 L 745 657 Q 745 678 725 678
+                L 550 672 Q 533 671 533 654 L 533 257 Q 534 240 551 236
+                L 638 222 Q 652 220 658 206 L 661 196 Q 663 190 669 188"/>
+            </defs>
+            <use class="cooling-channel" href="#coolant-channel"/>
+            <use class="cooling-pulse" href="#coolant-channel"/>
+          </svg>
           <div class="hardware-hotspots" role="group" aria-label="Internal hardware details">
             <button type="button" aria-expanded="false" aria-controls="layer-display"><span aria-hidden="true"></span>OLED display</button>
             <button type="button" aria-expanded="false" aria-controls="layer-cooling"><span aria-hidden="true"></span>Liquid cooling</button>
