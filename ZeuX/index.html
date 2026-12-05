@@ -19,6 +19,7 @@
         <a href="#performance">Performance</a>
         <a href="#hardware">Hardware</a>
         <a href="#features">Features</a>
+        <a href="#demos">Demos</a>
         <a href="#ecosystem">Ecosystem</a>
       </nav>
       <a class="button button-small button-outline" href="#editions">Compare editions</a>
@@ -35,6 +36,7 @@
           <div class="hero-actions">
             <a class="button button-primary" href="#editions">Explore editions</a>
             <a class="button button-glass" href="#design">View the phone</a>
+            <button class="button button-glass" type="button" id="start-presentation" aria-haspopup="dialog">Presentation mode</button>
           </div>
         </div>
       </div>
@@ -142,6 +144,59 @@
         </ul>
       </div>
     </section>
+    <section class="wrap section" id="demos" aria-labelledby="demos-title">
+      <p class="eyebrow"><span></span> Product demos</p>
+      <h2 id="demos-title">Try it yourself.</h2>
+      <div class="demo-grid">
+        <article class="demo-card" id="mini-demo" aria-labelledby="mini-demo-title">
+          <div class="demo-copy">
+            <h3 id="mini-demo-title">Try ZeuXMini</h3>
+            <p>Choose a sample command to see how the built-in AI could help during a game.</p>
+          </div>
+          <div class="mini-response" id="mini-response" role="status" aria-atomic="true">
+            <span class="demo-spark" aria-hidden="true">✦</span>
+            <p><strong id="mini-reply-title">ZeuXMini is ready</strong><span id="mini-reply-copy">Pick a command to start the simulation.</span></p>
+          </div>
+          <div class="demo-actions">
+            <button class="button button-outline" type="button" data-mini-command="replay">Save that play</button>
+            <button class="button button-outline" type="button" data-mini-command="gaming">Turn on Game Mode</button>
+          </div>
+          <a class="demo-link" href="#game-lab">View the Game Mode readout</a>
+        </article>
+        <article class="demo-card" id="map-demo" aria-labelledby="map-demo-title">
+          <div class="demo-copy">
+            <h3 id="map-demo-title">Try ZeuXMap</h3>
+            <p>Use a simulated MyZeuX screen to remotely lock a linked ZeuX.</p>
+          </div>
+          <div class="map-screen" id="map-device" data-locked="false" role="status" aria-atomic="true">
+            <div class="map-location" aria-hidden="true"><span></span></div>
+            <div class="map-device-state"><small>Linked ZeuX</small><strong id="map-status">Ready to lock</strong><span id="map-message">Demo device connected</span></div>
+          </div>
+          <div class="demo-actions"><button class="button button-outline" type="button" id="map-toggle">Lock ZeuX</button></div>
+        </article>
+        <article class="demo-card camera-demo" id="camera-demo" aria-labelledby="camera-demo-title">
+          <div class="demo-copy">
+            <h3 id="camera-demo-title">Explore the 150× zoom</h3>
+            <p>Zoom in on the cyan X above the track. This illustrated simulation shows the change in framing.</p>
+          </div>
+          <div class="camera-view">
+            <img id="zoom-image" src="ZeuX-Zoom-Demo.jpg" width="1672" height="941" loading="lazy" decoding="async" alt="Night circuit with a cyan X on the start gantry at the center">
+            <span class="camera-reticle" aria-hidden="true"></span>
+            <output id="zoom-level" for="zoom-range" aria-hidden="true">1×</output>
+          </div>
+          <div class="camera-controls">
+            <label for="zoom-range">Camera zoom</label>
+            <input id="zoom-range" type="range" min="1" max="150" value="1" aria-valuetext="1× zoom">
+            <div class="view-switch" role="group" aria-label="Zoom presets">
+              <button type="button" data-zoom="1" aria-pressed="true">1×</button>
+              <button type="button" data-zoom="10" aria-pressed="false">10×</button>
+              <button type="button" data-zoom="50" aria-pressed="false">50×</button>
+              <button type="button" data-zoom="150" aria-pressed="false">150×</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
     <section class="wrap section" id="ecosystem" aria-labelledby="ecosystem-title">
       <p class="eyebrow"><span></span> ZeuX ecosystem</p>
       <h2 id="ecosystem-title">Connect, command, and protect.</h2>
@@ -181,6 +236,16 @@
             <p>Concept prices in Thai baht (THB) for a class presentation.</p>
           </div>
         </form>
+        <details class="comparison" id="compare-editions">
+          <summary>Compare all editions</summary>
+          <div class="comparison-scroll" tabindex="0" role="region" aria-label="Edition comparison table">
+            <table>
+              <caption>All editions include Vortex X1, Prism G1, and FluxDrive.</caption>
+              <thead><tr><th scope="col">Edition</th><th scope="col">RAM</th><th scope="col">Storage</th><th scope="col">Price</th></tr></thead>
+              <tbody data-edition-rows></tbody>
+            </table>
+          </div>
+        </details>
       </div>
     </section>
   </main>
@@ -197,6 +262,53 @@
       <p class="dialog-note">This selection is part of the class demo. No order has been placed.</p>
       <button class="button button-primary" autofocus>Back to editions</button>
     </form>
+  </dialog>
+  <dialog id="presentation-dialog" aria-label="ZeuX class presentation">
+    <div class="presentation-layout">
+      <header class="presentation-bar">
+        <span class="wordmark" aria-label="ZeuX"><span class="brand-mark" aria-hidden="true"></span>ZeuX</span>
+        <button class="button button-outline" id="exit-presentation" type="button" autofocus>Exit presentation</button>
+      </header>
+      <section class="presentation-slide presentation-hero" aria-label="Phone reveal">
+        <div>
+          <p class="eyebrow"><span></span> Gaming phone concept</p>
+          <h2>Power in <em>play.</em></h2>
+          <p>A graphite gaming phone with a 144 Hz adaptive OLED, active liquid cooling, and a 7.8 mm design target.</p>
+        </div>
+        <img src="ZeuX-Hero.jpg" width="1672" height="941" alt="" loading="lazy">
+      </section>
+      <section class="presentation-slide presentation-art" aria-label="Chips" hidden>
+        <div><p class="eyebrow">Performance</p><h2>The chips inside.</h2><p>Vortex X1 handles the game. Prism G1 renders it. FluxDrive loads it.</p></div>
+        <img src="ZeuX-Chip-Concept.png" width="2172" height="724" alt="Vortex X1 CPU, Prism G1 GPU, and FluxDrive storage" loading="lazy">
+      </section>
+      <section class="presentation-slide presentation-art" aria-label="Hardware" hidden>
+        <div><p class="eyebrow">Hardware</p><h2>Inside ZeuX.</h2><p>A slim OLED, a sealed cooling loop, and a dual-cell battery fit behind the graphite shell.</p></div>
+        <img src="ZeuX-Internal-Hardware-Concept.png" width="1672" height="941" alt="Exploded ZeuX showing the OLED, cooling plate, electronics, and rear shell" loading="lazy">
+      </section>
+      <section class="presentation-slide presentation-demos" aria-label="Product demos" hidden>
+        <p class="eyebrow">Live walkthrough</p><h2>Put ZeuX to the test.</h2>
+        <div class="presentation-demo-links">
+          <a href="#mini-demo"><strong>ZeuXMini</strong><span>Try a gaming command</span></a>
+          <a href="#camera-demo"><strong>Camera zoom</strong><span>Frame the track at 150×</span></a>
+          <a href="#map-demo"><strong>ZeuXMap</strong><span>Lock a simulated device</span></a>
+        </div>
+      </section>
+      <section class="presentation-slide presentation-editions" aria-label="Editions and prices" hidden>
+        <p class="eyebrow">Editions</p><h2>Find your ZeuX.</h2>
+        <div class="comparison-scroll" tabindex="0" role="region" aria-label="Edition prices">
+          <table>
+            <caption>Concept prices in Thai baht (THB).</caption>
+            <thead><tr><th scope="col">Edition</th><th scope="col">RAM</th><th scope="col">Storage</th><th scope="col">Price</th></tr></thead>
+            <tbody data-edition-rows></tbody>
+          </table>
+        </div>
+      </section>
+      <footer class="presentation-bar presentation-controls">
+        <button class="button button-outline" id="previous-slide" type="button">Previous</button>
+        <div><output id="slide-position" aria-live="polite">1 / 5 · Phone reveal</output><small>Use ← and → to navigate</small></div>
+        <button class="button button-primary" id="next-slide" type="button">Next</button>
+      </footer>
+    </div>
   </dialog>
 </body>
 </html>
