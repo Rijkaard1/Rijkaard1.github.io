@@ -210,8 +210,11 @@ h3 { font-size: 23px; letter-spacing: -0.035em; }
 .edition-option:hover > span { border-color: #5e8799; }
 .edition-option input:checked + span { border-color: var(--cyan); background: #10232e; }
 .edition-option strong { padding-right: 23px; font-size: 17px; }
-.edition-option b { color: var(--cyan); font-size: 32px; letter-spacing: -0.05em; }
+.edition-option b { color: var(--text); font-size: 28px; letter-spacing: -0.05em; }
 .edition-option small, .edition-actions p { color: var(--muted); font-size: 13px; }
+.edition-price { color: var(--cyan); font: 700 30px/1.15 var(--heading); letter-spacing: -0.045em; }
+.edition-option .edition-price { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
+.dialog-body .edition-price { margin: 16px 0; }
 .edition-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; margin-top: 20px; }
 .edition-actions p { margin: 0; }
 .footer { display: flex; align-items: center; justify-content: space-between; padding-block: 23px; }
