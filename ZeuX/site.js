@@ -127,14 +127,21 @@ mapToggle.addEventListener("click", () => {
 });
 
 const zoomRange = document.querySelector("#zoom-range");
-const zoomImage = document.querySelector("#zoom-image");
+const telephotoImage = document.querySelector("#zoom-telephoto");
+const cameraView = telephotoImage.parentElement;
 const zoomLevel = document.querySelector("#zoom-level");
 const zoomPresets = document.querySelectorAll("[data-zoom]");
 
-function showZoom(zoom) {
+function showZoom(zoom, animatePreset = false) {
   const label = `${zoom}×`;
-  const crop = 1 + 5 * Math.log(zoom) / Math.log(Number(zoomRange.max));
-  zoomImage.style.setProperty("--zoom-crop", crop);
+  const maxZoom = Number(zoomRange.max);
+  const crop = 1 + 5 * Math.log(zoom) / Math.log(maxZoom);
+  const telephotoStart = 75;
+  const telephotoProgress = Math.max(0, (zoom - telephotoStart) / (maxZoom - telephotoStart));
+  cameraView.classList.toggle("zoom-preset-active", animatePreset);
+  cameraView.style.setProperty("--zoom-crop", crop);
+  cameraView.style.setProperty("--telephoto-scale", 1 + telephotoProgress * 0.16);
+  cameraView.style.setProperty("--telephoto-opacity", telephotoProgress);
   zoomLevel.textContent = label;
   zoomRange.setAttribute("aria-valuetext", `${label} zoom`);
   for (const preset of zoomPresets) {
@@ -142,11 +149,21 @@ function showZoom(zoom) {
   }
 }
 
+function showTelephotoWhenReady() {
+  cameraView.classList.add("telephoto-ready");
+}
+
+if (telephotoImage.complete && telephotoImage.naturalWidth > 0) {
+  showTelephotoWhenReady();
+} else {
+  telephotoImage.addEventListener("load", showTelephotoWhenReady, { once: true });
+}
+
 zoomRange.addEventListener("input", () => showZoom(zoomRange.valueAsNumber));
 for (const preset of zoomPresets) {
   preset.addEventListener("click", () => {
     zoomRange.value = preset.dataset.zoom;
-    showZoom(zoomRange.valueAsNumber);
+    showZoom(zoomRange.valueAsNumber, true);
   });
 }
 showZoom(zoomRange.valueAsNumber);

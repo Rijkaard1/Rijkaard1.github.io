@@ -7,8 +7,8 @@
   <meta name="description" content="Meet ZeuX, a fictional gaming phone designed for extreme performance in a slim graphite body.">
   <title>ZeuX — The Gaming Phone Concept</title>
   <link rel="preload" as="image" href="ZeuX-Hero.jpg">
-  <link rel="stylesheet" href="styles.css?v=coolant-flow">
-  <script src="site.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=camera-zoom">
+  <script src="site.js?v=camera-zoom" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -193,10 +193,11 @@
         <article class="demo-card camera-demo" id="camera-demo" aria-labelledby="camera-demo-title">
           <div class="demo-copy">
             <h3 id="camera-demo-title">Explore the 150× zoom</h3>
-            <p>Zoom in on the cyan X above the track. This illustrated simulation shows the change in framing.</p>
+            <p>Zoom in on the cyan X above the track. This simulation uses a separate close-up at high zoom.</p>
           </div>
           <div class="camera-view">
-            <img id="zoom-image" src="ZeuX-Zoom-Demo.jpg" width="1672" height="941" loading="lazy" decoding="async" alt="Night circuit with a cyan X on the start gantry at the center">
+            <img id="zoom-image" src="ZeuX-Zoom-Demo.jpg" width="1672" height="941" fetchpriority="low" decoding="async" alt="Night circuit with a cyan X on the start gantry at the center">
+            <img id="zoom-telephoto" src="ZeuX-Zoom-Telephoto.webp" width="1672" height="941" fetchpriority="low" decoding="async" alt="">
             <span class="camera-reticle" aria-hidden="true"></span>
             <output id="zoom-level" for="zoom-range" aria-hidden="true">1×</output>
           </div>
