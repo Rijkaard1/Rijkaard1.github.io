@@ -21,16 +21,15 @@ editionForm.addEventListener("submit", (event) => {
   editionDialog.showModal();
 });
 
-for (const tableBody of document.querySelectorAll("[data-edition-rows]")) {
-  for (const edition of editionOptions) {
-    const row = tableBody.insertRow();
-    const heading = document.createElement("th");
-    heading.scope = "row";
-    heading.textContent = edition.name;
-    row.append(heading);
-    for (const value of [edition.memory, edition.storage, edition.price]) {
-      row.insertCell().textContent = value;
-    }
+const editionTable = document.querySelector("#compare-editions tbody");
+for (const edition of editionOptions) {
+  const row = editionTable.insertRow();
+  const heading = document.createElement("th");
+  heading.scope = "row";
+  heading.textContent = edition.name;
+  row.append(heading);
+  for (const value of [edition.memory, edition.storage, edition.price]) {
+    row.insertCell().textContent = value;
   }
 }
 
@@ -151,46 +150,6 @@ for (const preset of zoomPresets) {
   });
 }
 showZoom(zoomRange.valueAsNumber);
-
-const presentation = document.querySelector("#presentation-dialog");
-const slides = Array.from(presentation.querySelectorAll(".presentation-slide"));
-const previousSlide = document.querySelector("#previous-slide");
-const nextSlide = document.querySelector("#next-slide");
-const slidePosition = document.querySelector("#slide-position");
-let currentSlide = 0;
-
-function showSlide(index) {
-  currentSlide = Math.min(Math.max(index, 0), slides.length - 1);
-  for (const [position, slide] of slides.entries()) {
-    slide.hidden = position !== currentSlide;
-  }
-  const title = slides[currentSlide].getAttribute("aria-label");
-  slidePosition.textContent = `${currentSlide + 1} / ${slides.length} · ${title}`;
-  previousSlide.setAttribute("aria-disabled", String(currentSlide === 0));
-  nextSlide.setAttribute("aria-disabled", String(currentSlide === slides.length - 1));
-}
-
-document.querySelector("#start-presentation").addEventListener("click", () => {
-  showSlide(0);
-  presentation.showModal();
-});
-document.querySelector("#exit-presentation").addEventListener("click", () => presentation.close());
-previousSlide.addEventListener("click", () => showSlide(currentSlide - 1));
-nextSlide.addEventListener("click", () => showSlide(currentSlide + 1));
-
-presentation.addEventListener("keydown", (event) => {
-  if (event.altKey || event.ctrlKey || event.metaKey || event.target.closest(".comparison-scroll")) {
-    return;
-  }
-  if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
-    event.preventDefault();
-    showSlide(currentSlide + (event.key === "ArrowRight" ? 1 : -1));
-  }
-});
-
-for (const link of presentation.querySelectorAll(".presentation-demo-links a")) {
-  link.addEventListener("click", () => presentation.close());
-}
 
 for (const explorer of document.querySelectorAll(".hardware-explorer")) {
   const hardware = Array.from(explorer.querySelectorAll(".hardware-hotspots button"), (button) => ({
