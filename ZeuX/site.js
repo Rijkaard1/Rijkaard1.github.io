@@ -214,3 +214,66 @@ if ("IntersectionObserver" in window && matchMedia("(prefers-reduced-motion: no-
     revealObserver.observe(section);
   }
 }
+
+document.documentElement.classList.add("js");
+
+const siteNav = document.querySelector("#site-nav");
+const navToggle = document.querySelector(".nav-toggle");
+navToggle.hidden = false;
+
+function setMenu(open) {
+  siteNav.classList.toggle("is-open", open);
+  navToggle.setAttribute("aria-expanded", String(open));
+}
+
+navToggle.addEventListener("click", () => setMenu(navToggle.getAttribute("aria-expanded") !== "true"));
+siteNav.addEventListener("click", (event) => {
+  if (event.target.closest("a")) setMenu(false);
+});
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && siteNav.classList.contains("is-open")) {
+    setMenu(false);
+    navToggle.focus();
+  }
+});
+
+const navLinks = new Map(Array.from(siteNav.querySelectorAll("a"), (link) => [link.getAttribute("href").slice(1), link]));
+if ("IntersectionObserver" in window) {
+  const visible = new Set();
+  const spy = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (entry.isIntersecting) visible.add(entry.target.id);
+      else visible.delete(entry.target.id);
+    }
+    const current = [...navLinks.keys()].find((id) => visible.has(id));
+    for (const [id, link] of navLinks) {
+      if (id === current) link.setAttribute("aria-current", "true");
+      else link.removeAttribute("aria-current");
+    }
+  }, { rootMargin: "-35% 0px -55% 0px" });
+  for (const id of navLinks.keys()) {
+    const target = document.getElementById(id);
+    if (target) spy.observe(target);
+  }
+}
+
+if ("IntersectionObserver" in window && matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+  const counters = document.querySelectorAll("[data-count]");
+  const countObserver = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      countObserver.unobserve(entry.target);
+      const el = entry.target;
+      const end = Number(el.dataset.count);
+      const decimals = Number(el.dataset.decimals || 0);
+      const start = performance.now();
+      const tick = (now) => {
+        const t = Math.min(1, (now - start) / 1100);
+        el.textContent = (end * (1 - Math.pow(1 - t, 3))).toFixed(decimals);
+        if (t < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    }
+  }, { threshold: 0.6 });
+  counters.forEach((el) => countObserver.observe(el));
+}
