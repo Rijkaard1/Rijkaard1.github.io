@@ -4,25 +4,41 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#080c13">
-  <meta name="description" content="Meet ZeuX, a fictional gaming phone designed for extreme performance in a slim graphite body.">
+  <meta name="description" content="Meet ZeuX, a slim graphite gaming phone with active liquid cooling, a 144 Hz adaptive OLED and 150 W fast charging. Concept design for a class project.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="ZeuX-Hero.webp">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ZeuX">
+  <meta property="og:title" content="ZeuX — Power in play.">
+  <meta property="og:description" content="A slim graphite gaming phone with active liquid cooling, a 144 Hz adaptive OLED and 150 W fast charging.">
+  <meta property="og:image" content="ZeuX-Hero.webp">
+  <meta property="og:image:width" content="1672">
+  <meta property="og:image:height" content="941">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ZeuX — Power in play.">
+  <meta name="twitter:image" content="ZeuX-Hero.webp">
   <title>ZeuX — The Gaming Phone Concept</title>
-  <link rel="preload" as="image" href="ZeuX-Hero.jpg">
-  <link rel="stylesheet" href="styles.css?v=angle-shots">
-  <script src="site.js?v=angle-shots" defer></script>
+  <link rel="preload" as="image" href="ZeuX-Hero.webp">
+  <link rel="stylesheet" href="styles.css?v=polish">
+  <script src="site.js?v=polish" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="wordmark" href="#top" aria-label="ZeuX home"><span class="brand-mark" aria-hidden="true"></span>ZeuX</a>
-      <nav aria-label="Main navigation">
+      <nav id="site-nav" aria-label="Main navigation">
         <a href="#performance">Performance</a>
         <a href="#hardware">Hardware</a>
         <a href="#features">Features</a>
         <a href="#demos">Demos</a>
         <a href="#ecosystem">Ecosystem</a>
+        <a href="#specs">Specs</a>
       </nav>
-      <a class="button button-small button-outline" href="#editions">Compare editions</a>
+      <div class="header-actions">
+        <a class="button button-small button-outline" href="#editions">Compare editions</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu" hidden><span aria-hidden="true"></span></button>
+      </div>
     </div>
   </header>
   <main id="main">
@@ -30,9 +46,9 @@
       <div class="hero-art" aria-hidden="true"></div>
       <div class="hero-inner wrap">
         <div class="hero-copy">
-          <p class="eyebrow"><span></span> Gaming phone concept</p>
+          <p class="eyebrow"><span></span> Gaming phone</p>
           <h1 id="hero-title">Power in<br><em>play.</em></h1>
-          <p class="hero-description">Meet ZeuX. A slim graphite gaming phone with active liquid cooling, a 144 Hz adaptive OLED, and performance built for long sessions.</p>
+          <p class="hero-description">Meet ZeuX: a slim graphite gaming phone with active liquid cooling, a 144 Hz adaptive OLED, and performance built for long sessions.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#editions">Explore editions</a>
             <a class="button button-glass" href="#design">View the phone</a>
@@ -42,10 +58,11 @@
     </section>
     <div class="stat-band">
       <dl class="wrap stat-grid">
-        <div><dt>Body thickness</dt><dd>7.8 <small>mm</small></dd></div>
-        <div><dt>Design weight</dt><dd>185 <small>g</small></dd></div>
-        <div><dt>Adaptive OLED</dt><dd>144 <small>Hz</small></dd></div>
-        <div><dt>Fast charging</dt><dd>150 <small>W</small></dd></div>
+        <div><dt>Body thickness</dt><dd><span data-count="7.8" data-decimals="1">7.8</span> <small>mm</small></dd></div>
+        <div><dt>Design weight</dt><dd><span data-count="185">185</span> <small>g</small></dd></div>
+        <div><dt>Adaptive OLED</dt><dd><span data-count="144">144</span> <small>Hz</small></dd></div>
+        <div><dt>Fast charging</dt><dd><span data-count="150">150</span> <small>W</small></dd></div>
+        <div><dt>Hybrid zoom</dt><dd><span data-count="150">150</span><small>×</small></dd></div>
       </dl>
     </div>
     <section class="wrap section design-section" id="design" aria-labelledby="design-title">
@@ -63,15 +80,15 @@
       </div>
       <figure class="phone-gallery" data-angle="all" aria-label="ZeuX product angle gallery">
         <div class="angle-shot" data-shot="front">
-          <img src="ZeuX-Angle-Front.png" width="1024" height="1536" loading="eager" decoding="async" alt="ZeuX front view with its cyan X OLED wallpaper">
+          <img src="ZeuX-Angle-Front.webp" width="900" height="1350" loading="lazy" decoding="async" alt="ZeuX front view with its cyan X OLED wallpaper">
           <figcaption><span>01</span><strong>Front</strong><small>144 Hz adaptive OLED</small></figcaption>
         </div>
         <div class="angle-shot" data-shot="back">
-          <img src="ZeuX-Angle-Back.png" width="1024" height="1536" loading="eager" decoding="async" alt="ZeuX rear view with cyan slash and triple camera shelf">
+          <img src="ZeuX-Angle-Back.webp" width="900" height="1350" loading="lazy" decoding="async" alt="ZeuX rear view with cyan slash and triple camera shelf">
           <figcaption><span>02</span><strong>Back</strong><small>48 MP / 150× telephoto array</small></figcaption>
         </div>
         <div class="angle-shot" data-shot="side">
-          <img src="ZeuX-Angle-Side.png" width="768" height="1536" loading="eager" decoding="async" alt="ZeuX slim side profile with cyan shoulder controls">
+          <img src="ZeuX-Angle-Side.webp" width="900" height="1599" loading="lazy" decoding="async" alt="ZeuX slim side profile with cyan shoulder controls">
           <figcaption><span>03</span><strong>Side</strong><small>Flush per-game shoulder controls</small></figcaption>
         </div>
       </figure>
@@ -82,7 +99,7 @@
       <p class="section-intro">Select a chip to see what it does.</p>
       <div class="hardware-explorer">
         <div class="hardware-stage hardware-stage-chips">
-          <img src="ZeuX-Chip-Concept.png" width="2172" height="724" loading="lazy" decoding="async" alt="Graphite and cyan packages for the Vortex X1 CPU, Prism G1 GPU, and FluxDrive storage">
+          <img src="ZeuX-Chip-Concept.webp" width="1600" height="533" loading="lazy" decoding="async" alt="Graphite and cyan packages for the Vortex X1 CPU, Prism G1 GPU, and FluxDrive storage">
           <div class="hardware-hotspots" role="group" aria-label="Chip details">
             <button type="button" aria-expanded="false" aria-controls="chip-vortex"><span aria-hidden="true"></span>Vortex X1</button>
             <button type="button" aria-expanded="false" aria-controls="chip-prism"><span aria-hidden="true"></span>Prism G1</button>
@@ -102,7 +119,7 @@
       <p class="section-intro">Select a layer to see how the display, cooling system, electronics, and shell fit together.</p>
       <div class="hardware-explorer">
         <div class="hardware-stage hardware-stage-layers">
-          <img src="ZeuX-Internal-Hardware-Concept.png" width="1672" height="941" loading="lazy" decoding="async" alt="Exploded ZeuX from left to right: OLED, cooling plate, circuit board and battery, graphite rear shell">
+          <img src="ZeuX-Internal-Hardware-Concept.webp" width="1600" height="900" loading="lazy" decoding="async" alt="Exploded ZeuX from left to right: OLED, cooling plate, circuit board and battery, graphite rear shell">
           <svg class="cooling-trace" viewBox="0 0 1672 941" aria-hidden="true" focusable="false">
             <defs>
               <path id="coolant-channel" pathLength="100" d="M 714 239
@@ -167,7 +184,10 @@
           <article class="card"><h3>48 MP camera</h3><p>Frame distant subjects with up to 150× hybrid periscope zoom. Capture video at up to 8K and 90 fps.</p></article>
         </div>
         <ul class="hardware-list" aria-label="Additional hardware">
-          <li>Clear stereo game audio</li><li>5G</li><li>Two physical SIM slots</li><li>Bluetooth up to 1 km outdoors in clear line of sight with compatible accessories</li>
+          <li><span>Network</span><strong>5G</strong></li>
+          <li><span>SIM</span><strong>Dual physical SIM</strong></li>
+          <li><span>Audio</span><strong>Stereo game audio</strong></li>
+          <li><span>Bluetooth</span><strong>Up to 1 km<sup><a href="#spec-notes" aria-label="See note">*</a></sup></strong></li>
         </ul>
       </div>
     </section>
@@ -177,6 +197,7 @@
       <div class="demo-grid">
         <article class="demo-card" id="mini-demo" aria-labelledby="mini-demo-title">
           <div class="demo-copy">
+            <p class="demo-tag">AI assistant</p>
             <h3 id="mini-demo-title">Try ZeuXMini</h3>
             <p>Choose a sample command to see how the built-in AI could help during a game.</p>
           </div>
@@ -192,6 +213,7 @@
         </article>
         <article class="demo-card" id="map-demo" aria-labelledby="map-demo-title">
           <div class="demo-copy">
+            <p class="demo-tag">Device security</p>
             <h3 id="map-demo-title">Try ZeuXMap</h3>
             <p>Use a simulated MyZeuX screen to remotely lock a linked ZeuX.</p>
           </div>
@@ -203,11 +225,12 @@
         </article>
         <article class="demo-card camera-demo" id="camera-demo" aria-labelledby="camera-demo-title">
           <div class="demo-copy">
+            <p class="demo-tag">Camera</p>
             <h3 id="camera-demo-title">Explore the 150× zoom</h3>
             <p>Zoom in on the cyan X above the track. This simulation uses a separate close-up at high zoom.</p>
           </div>
           <div class="camera-view">
-            <img id="zoom-image" src="ZeuX-Zoom-Demo.jpg" width="1672" height="941" fetchpriority="low" decoding="async" alt="Night circuit with a cyan X on the start gantry at the center">
+            <img id="zoom-image" src="ZeuX-Zoom-Demo.webp" width="1672" height="941" fetchpriority="low" decoding="async" alt="Night circuit with a cyan X on the start gantry at the center">
             <img id="zoom-telephoto" src="ZeuX-Zoom-Telephoto.webp" width="1672" height="941" fetchpriority="low" decoding="async" alt="">
             <span class="camera-reticle" aria-hidden="true"></span>
             <output id="zoom-level" for="zoom-range" aria-hidden="true">1×</output>
@@ -228,13 +251,75 @@
     <section class="wrap section" id="ecosystem" aria-labelledby="ecosystem-title">
       <p class="eyebrow"><span></span> ZeuX ecosystem</p>
       <h2 id="ecosystem-title">Connect, command, and protect.</h2>
-      <img class="logo-board" src="ZeuX-Logo-Board.png" width="1672" height="941" loading="lazy" alt="ZeuX logo with matching ZeuXMini, ZeuXBolt, MyZeuX, and ZeuXMap marks">
+      <img class="logo-board" src="ZeuX-Logo-Board.webp" width="1200" height="675" loading="lazy" decoding="async" alt="ZeuX logo with matching ZeuXMini, ZeuXBolt, MyZeuX, and ZeuXMap marks">
       <div class="ecosystem-grid">
         <article class="card"><h3>ZeuXMini</h3><p>Ask the built-in AI to launch games, change permitted settings, or save a replay. Private content and sensitive actions require owner approval or authentication.</p></article>
         <article class="card"><h3>ZeuXBolt</h3><p>Built-in access to participating Wi-Fi hotspots with up to 300 Mbps upload and download. The first three months are free, followed by a monthly subscription.</p></article>
         <article class="card"><h3>MyZeuX</h3><p>Link a second phone to your ZeuX. The companion app supports devices running versions newer than Android 11 or iOS 18.</p></article>
         <article class="card"><h3>ZeuXMap</h3><p>If your ZeuX is stolen, sign in to MyZeuX on your linked phone to remotely lock it.</p></article>
       </div>
+    </section>
+    <section class="wrap section" id="specs" aria-labelledby="specs-title">
+      <p class="eyebrow"><span></span> Tech specs</p>
+      <h2 id="specs-title">Everything inside.</h2>
+      <p class="section-intro">The full ZeuX specification at a glance.</p>
+      <div class="spec-grid">
+        <article class="spec-group">
+          <h3>Design</h3>
+          <dl>
+            <div><dt>Display</dt><dd>Flat 144 Hz adaptive OLED</dd></div>
+            <div><dt>Thickness</dt><dd>7.8 mm</dd></div>
+            <div><dt>Weight</dt><dd>185 g</dd></div>
+            <div><dt>Finish</dt><dd>Matte graphite, electric cyan accents</dd></div>
+            <div><dt>Controls</dt><dd>Two flush per-game shoulder controls</dd></div>
+          </dl>
+        </article>
+        <article class="spec-group">
+          <h3>Performance</h3>
+          <dl>
+            <div><dt>CPU</dt><dd>Vortex X1, 8 cores (1 prime, 3 performance, 4 efficiency)</dd></div>
+            <div><dt>GPU</dt><dd>Prism G1, 12 cores with hardware ray tracing</dd></div>
+            <div><dt>Memory</dt><dd>12 GB (512 GB and 1 TB), 16 GB (2 TB)</dd></div>
+            <div><dt>Storage</dt><dd>FluxDrive, 512 GB, 1 TB or 2 TB</dd></div>
+            <div><dt>Cooling</dt><dd>Sealed active liquid-cooling loop</dd></div>
+          </dl>
+        </article>
+        <article class="spec-group">
+          <h3>Camera</h3>
+          <dl>
+            <div><dt>Main sensor</dt><dd>48 MP</dd></div>
+            <div><dt>Zoom</dt><dd>Up to 150× hybrid periscope zoom</dd></div>
+            <div><dt>Video</dt><dd>Up to 8K at 90 fps</dd></div>
+          </dl>
+        </article>
+        <article class="spec-group">
+          <h3>Battery &amp; charging</h3>
+          <dl>
+            <div><dt>Battery</dt><dd>Dual-cell</dd></div>
+            <div><dt>Charging</dt><dd>150 W fast charging</dd></div>
+            <div><dt>Bypass mode</dt><dd>Powers the phone directly from the charger</dd></div>
+          </dl>
+        </article>
+        <article class="spec-group">
+          <h3>Connectivity</h3>
+          <dl>
+            <div><dt>Network</dt><dd>5G</dd></div>
+            <div><dt>SIM</dt><dd>Two physical SIM slots</dd></div>
+            <div><dt>Bluetooth</dt><dd>Up to 1 km<a href="#spec-notes" aria-label="See note">*</a></dd></div>
+            <div><dt>Audio</dt><dd>Stereo game audio</dd></div>
+          </dl>
+        </article>
+        <article class="spec-group">
+          <h3>Ecosystem</h3>
+          <dl>
+            <div><dt>ZeuXMini</dt><dd>Built-in AI assistant</dd></div>
+            <div><dt>ZeuXBolt</dt><dd>Wi-Fi up to 300 Mbps, first 3 months free</dd></div>
+            <div><dt>MyZeuX</dt><dd>Companion app for Android newer than 11 or iOS 18</dd></div>
+            <div><dt>ZeuXMap</dt><dd>Remote lock</dd></div>
+          </dl>
+        </article>
+      </div>
+      <p class="spec-notes" id="spec-notes">* Bluetooth range is measured outdoors in clear line of sight with compatible accessories. Specifications are for a concept design and may change.</p>
     </section>
     <section class="edition-section" id="editions" aria-labelledby="editions-title">
       <div class="wrap section">
@@ -277,9 +362,31 @@
       </div>
     </section>
   </main>
-  <footer class="wrap footer">
-    <a class="wordmark" href="#top" aria-label="ZeuX home"><span class="brand-mark" aria-hidden="true"></span>ZeuX</a>
-    <a href="#top">Back to top</a>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="wordmark" href="#top" aria-label="ZeuX home"><span class="brand-mark" aria-hidden="true"></span>ZeuX</a>
+        <p>Power in play. A slim graphite gaming phone with active liquid cooling and a 144 Hz adaptive OLED.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <h2>Explore</h2>
+        <a href="#design">Design</a>
+        <a href="#performance">Performance</a>
+        <a href="#hardware">Hardware</a>
+        <a href="#features">Features</a>
+      </nav>
+      <nav class="footer-nav" aria-label="Footer sections">
+        <h2>Discover</h2>
+        <a href="#demos">Demos</a>
+        <a href="#ecosystem">Ecosystem</a>
+        <a href="#editions">Editions</a>
+        <a href="#top">Back to top</a>
+      </nav>
+    </div>
+    <div class="wrap footer-legal">
+      <p>ZeuX is a concept product created for a class project. It is not for sale, and no order can be placed. Prices and specifications are illustrative.</p>
+      <p>&copy; 2026 ZeuX Concept. All rights reserved.</p>
+    </div>
   </footer>
   <dialog id="edition-dialog" aria-labelledby="preview-title">
     <form method="dialog" class="dialog-body">
