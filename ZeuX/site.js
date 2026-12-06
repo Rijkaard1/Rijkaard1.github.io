@@ -21,18 +21,6 @@ editionForm.addEventListener("submit", (event) => {
   editionDialog.showModal();
 });
 
-const editionTable = document.querySelector("#compare-editions tbody");
-for (const edition of editionOptions) {
-  const row = editionTable.insertRow();
-  const heading = document.createElement("th");
-  heading.scope = "row";
-  heading.textContent = edition.name;
-  row.append(heading);
-  for (const value of [edition.memory, edition.storage, edition.price]) {
-    row.insertCell().textContent = value;
-  }
-}
-
 const phoneGallery = document.querySelector(".phone-gallery");
 const galleryButtons = document.querySelectorAll("[data-view]");
 const viewCaption = document.querySelector("#view-caption");
@@ -276,4 +264,12 @@ if ("IntersectionObserver" in window && matchMedia("(prefers-reduced-motion: no-
     }
   }, { threshold: 0.6 });
   counters.forEach((el) => countObserver.observe(el));
+}
+
+for (const image of document.images) {
+  if (image.complete) continue;
+  image.classList.add("img-loading");
+  const reveal = () => image.classList.remove("img-loading");
+  image.addEventListener("load", reveal, { once: true });
+  image.addEventListener("error", reveal, { once: true });
 }
