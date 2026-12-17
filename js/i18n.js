@@ -225,8 +225,8 @@
     "View repository →": "Repository ansehen →",
     "Personal project · Command-line tool · Windows": "Eigenes Projekt · Kommandozeilen-Tool · Windows",
     "Last updated:": "Zuletzt aktualisiert:",
-    "A Python security checker for Windows that runs from a simple menu. It shows which network you are on, whether your Wi-Fi is safe, your public IP details, the IP addresses your laptop is talking to (and warns about new ones), apps opened in the last 24 hours, downloads from the last month rated SAFE / CAUTION / WARNING, startup programs, and open ports. It can also find a file by name and type, and save every scan to a log.":
-      "Ein Python-Sicherheitsprüfer für Windows, der über ein einfaches Menü läuft. Er zeigt, in welchem Netzwerk du bist, ob dein WLAN sicher ist, deine öffentlichen IP-Daten, die IP-Adressen, mit denen dein Laptop kommuniziert (und warnt vor neuen), in den letzten 24 Stunden geöffnete Apps, Downloads des letzten Monats mit der Bewertung SAFE / CAUTION / WARNING, Autostart-Programme und offene Ports. Außerdem kann er Dateien nach Name und Typ finden und jeden Scan in einem Protokoll speichern.",
+    "This Python tool checks Wi-Fi, downloads, startup programs and listening ports on Windows. It flags new IP addresses and alerts you when a different app or port is used to connect to a familiar address. The risk score explains each finding and shows INCOMPLETE if a required check fails.":
+      "Dieses Python-Tool prüft unter Windows das WLAN, Downloads, Autostart-Programme und lauschende Ports. Es meldet neue IP-Adressen und warnt dich, wenn eine App erstmals eine bekannte Adresse kontaktiert oder einen neuen Port nutzt. Die Risikobewertung erklärt jeden Befund und zeigt INCOMPLETE an, wenn eine notwendige Prüfung fehlschlägt.",
     "Networking": "Netzwerke",
     "Standard library only": "Nur Standardbibliothek",
     "View source →": "Quellcode ansehen →",
@@ -276,8 +276,8 @@
     "Enlarge: She is free": "Vergrößern: Sie ist frei",
     "Victory: the Girl of Eden is free": "Sieg: Das Mädchen von Eden ist frei",
     "Enlarge: Simple Security System menu and risk score": "Vergrößern: Menü und Risikowert des Simple Security System",
-    "Simple Security System in PowerShell: the main menu with 12 options and the risk score of 33 out of 100 (moderate) with what raised it and tips":
-      "Simple Security System in PowerShell: das Hauptmenü mit 12 Optionen und der Risikowert 33 von 100 (mäßig), mit den Gründen dafür und Tipps",
+    "Simple Security System v1.3.0 menu and sample scan with a moderate risk score of 27 out of 100":
+      "Menü von Simple Security System v1.3.0 und Beispielscan mit einem mäßigen Risikowert von 27 von 100",
 
     /* ---------- Contact ---------- */
     "Contact": "Kontakt",

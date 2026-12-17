@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="833" viewBox="0 0 960 833" role="img" aria-labelledby="title">
+  <title id="title">Simple Security System v1.3.0 menu and sample risk assessment</title>
+  <rect width="960" height="833" fill="#0d0c15"/>
+  <rect width="960" height="42" fill="#1e1b32"/>
+  <g font-family="Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="16" fill="#eeeafc" xml:space="preserve">
+    <text x="24" y="27" fill="#c0b9db">PowerShell  /  python main.py</text>
+    <text x="936" y="27" text-anchor="end" fill="#c0b9db">Sample scan</text>
+    <text x="24" y="70"><tspan fill="#be93ff">    _______   </tspan></text>
+    <text x="24" y="91"><tspan fill="#be93ff">   /       \  </tspan>   <tspan font-weight="700">Simple Security System</tspan></text>
+    <text x="24" y="112"><tspan fill="#be93ff">  /   </tspan><tspan fill="#48f9a0" font-weight="700">SSS</tspan><tspan fill="#be93ff">   \ </tspan>   v1.3.0 (updated 2026-12-17)</text>
+    <text x="24" y="133"><tspan fill="#be93ff">  \         / </tspan>   Network, downloads and startup checks</text>
+    <text x="24" y="154"><tspan fill="#be93ff">   \_______/  </tspan></text>
+    <text x="24" y="196"><tspan fill="#48f9a0" font-weight="700">--- Simple Security System v1.3.0 (updated 2026-12-17) ---</tspan></text>
+    <text x="24" y="217"><tspan fill="#be93ff">1)</tspan> Current network info</text>
+    <text x="24" y="238"><tspan fill="#be93ff">2)</tspan> My public IP details</text>
+    <text x="24" y="259"><tspan fill="#be93ff">3)</tspan> Active connections / IPs seen</text>
+    <text x="24" y="280"><tspan fill="#be93ff">4)</tspan> Wi-Fi safety check</text>
+    <text x="24" y="301"><tspan fill="#be93ff">5)</tspan> Apps opened in last 24 hours</text>
+    <text x="24" y="322"><tspan fill="#be93ff">6)</tspan> Downloaded files check (last 30 days)</text>
+    <text x="24" y="343"><tspan fill="#be93ff">7)</tspan> Find a file location (by name and type)</text>
+    <text x="24" y="364"><tspan fill="#be93ff">8)</tspan> IP alerts (new and changed connections)</text>
+    <text x="24" y="385"><tspan fill="#be93ff">9)</tspan> Startup programs check</text>
+    <text x="24" y="406"><tspan fill="#be93ff">10)</tspan> Open ports check</text>
+    <text x="24" y="427"><tspan fill="#be93ff">11)</tspan> Risk score (overall)</text>
+    <text x="24" y="448"><tspan fill="#be93ff">12)</tspan> Log viewer (past scans)</text>
+    <text x="24" y="469"><tspan fill="#be93ff">13)</tspan> Run all and save to log</text>
+    <text x="24" y="490"><tspan fill="#be93ff">0)</tspan> Exit</text>
+    <text x="24" y="511">Choose: 11</text>
+    <text x="24" y="553"><tspan fill="#be93ff" font-weight="700">=== Risk score ===</tspan></text>
+    <text x="24" y="574">  Score : <tspan fill="#ffd776" font-weight="700">27</tspan> / 100   <tspan fill="#ffd776" font-weight="700">[MODERATE]</tspan></text>
+    <text x="24" y="595">  <tspan fill="#ffd776">[#####---------------]</tspan></text>
+    <text x="24" y="637">  Findings:</text>
+    <text x="24" y="658">    +20 Windows Firewall is OFF on an active profile</text>
+    <text x="24" y="679">        Tip: Check the active profiles in option 10.</text>
+    <text x="24" y="700">    +5  Wi-Fi rated OK</text>
+    <text x="24" y="721">        Tip: WPA3 is stronger if your router supports it.</text>
+    <text x="24" y="742">    +2  1 download(s) rated CAUTION</text>
+    <text x="24" y="763">        Tip: Check archives, scripts and unsigned files in option 6 before opening them.</text>
+    <text x="24" y="805">  Scale: LOW 0-19, MODERATE 20-49, HIGH 50-100. A rough guide, not a guarantee of safety.</text>
+  </g>
+</svg>
